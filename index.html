@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Google Search</title>
+  </head>
+  <body>
+    <main class="container">
+      <div class="links">
+        <a class="" href="imageSearch.html" role="button">
+          Image Search
+        </a>
+        <a class="" href="advanceSearch.html" role="button">
+          Advanced Search
+        </a>
+      </div>
+
+      <section class="search-section">
+        <h1>Google</h1>
+        <form class="search-form" action="https://google.com/search">
+          <div class="search-container">
+            <input
+              type="text"
+              placeholder="Type your search query..."
+              name="q"
+            />
+          </div>
+          <div>
+            <input
+              class="btn btn-primary"
+              type="submit"
+              value="Google Search"
+              name="btnK"
+              role="button"
+            />
+            <input
+              class="btn btn-secondary"
+              type="submit"
+              value="I’m Feeling Lucky"
+              name="btnI"
+              role="button"
+            />
+          </div>
+          
+        </form>
+      </section>
+    </main>
+    <style>
+      html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: stretch;
+        font-family: sans-serif;
+        text-align: center;
+      }
+      main {
+        margin-top: 200px;
+      }
+      input[type="text"] {
+        all: unset;
+        width: 55dvw;
+        min-width: 300px;
+        max-width: 600px;
+        padding: 10px;
+        padding-left: 20px;
+        font-size: 16px;
+        border-radius: 20px;
+        text-align: start;
+      }
+      input[type="submit"] {
+        padding: 10px 20px;
+        font-size: 16px;
+        margin-left: 10px;
+        border-radius: 12px;
+      }
+      h1 {
+        font-size: 62px;
+        margin-bottom: 20px;
+      }
+      .search-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+      }
+      .search-container {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background-color: #e7e5e5;
+        border-radius: 20px;
+        padding-right: 10px;
+      }
+      .search-form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+      }
+      .links {
+        position: absolute;
+        display: flex;
+        top: 0;
+        right: 0;
+        justify-content: end;
+        align-items: end;
+        gap: 10px;
+        margin: 20px;
+
+      }
+      .btn {
+        display: inline-block;
+        padding: 10px 20px;
+        font-size: 16px;
+        margin-left: 10px;
+        border-radius: 12px;
+        text-decoration: none;
+      }
+      .btn-primary {
+        background-color: #4285f4;
+        color: white;
+      }
+    </style>
+  </body>
+</html>
